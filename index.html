@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vibe Coding Course - Landing Page</title>
+    <link rel="stylesheet" href="main.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <a href="#hero" class="logo">Vibe Coding</a>
+        <nav>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#mission">Mission</a></li>
+            <li><a href="#vision">Vision</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </header>
+
+    <div class="sidebar">
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#mission">Mission</a></li>
+        <li><a href="#vision">Vision</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div role="main">
+
+      <section id="hero" class="hero-section">
+        <div class="container">
+          <div class="hero-content">
+            <h1>Unlock Your Coding Potential with Vibe Coding</h1>
+            <p>
+              Transform your career with our practical, hands-on coding courses.
+              Learn to debug, customize, and build like a pro.
+            </p>
+            <button id="cta-button" class="btn primary">Enroll Now</button>
+          </div>
+          <div class="hero-image">
+            <img src="assets/hero.png" alt="Hero Image of a person coding" />
+          </div>
+        </div>
+      </section>
+
+      <section id="mission" class="mission-section section-padding">
+        <div class="container">
+          <h2>Our Mission</h2>
+          <p>
+            At Vibe Coding, our mission is to empower individuals with the
+            practical skills and problem-solving mindset needed to excel in the
+            dynamic world of technology. We believe in learning by doing,
+            providing real-world scenarios that prepare you for a successful
+            career in coding and freelancing.
+          </p>
+        </div>
+      </section>
+
+      <section id="vision" class="vision-section section-padding">
+        <div class="container">
+          <h2>Our Vision</h2>
+          <p>
+            To be the leading platform for experiential coding education,
+            fostering a community of innovative and adaptable problem-solvers
+            who can confidently tackle any technical challenge and drive the
+            future of digital innovation.
+          </p>
+        </div>
+      </section>
+
+      <section id="cta" class="cta-section section-padding">
+        <div class="container">
+          <h2>Ready to Start Your Coding Journey?</h2>
+          <p>
+            Join thousands of successful students who have transformed their
+            careers with Vibe Coding. Our courses are designed for real-world
+            impact.
+          </p>
+          <button id="get-started-button" class="btn secondary">Get Started Today</button>
+        </div>
+      </section>
+
+      <section id="team" class="team-section section-padding">
+        <div class="container">
+          <h2>Meet Our Team</h2>
+          <div class="team-carousel-wrapper">
+            <button class="carousel-arrow carousel-arrow-left" id="team-carousel-left" aria-label="Previous team member">
+              &#8249;
+            </button>
+            <div class="team-carousel-container">
+              <div class="team-grid" id="team-carousel">
+                <div class="team-member">
+                  <img src="assets/hero.png" alt="Jane Doe" />
+                  <h3>Jane Doe</h3>
+                  <p>Lead Instructor</p>
+                </div>
+                <div class="team-member">
+                  <img src="assets/hero.png" alt="John Smith" />
+                  <h3>John Smith</h3>
+                  <p>Curriculum Developer</p>
+                </div>
+                <div class="team-member">
+                  <img src="assets/hero.png" alt="Emily White" />
+                  <h3>Emily White</h3>
+                  <p>Student Success Manager</p>
+                </div>
+                <div class="team-member">
+                  <img src="assets/hero.png" alt="Michael Brown" />
+                  <h3>Michael Brown</h3>
+                  <p>Frontend Expert</p>
+                </div>
+                <div class="team-member">
+                  <img src="assets/hero.png" alt="Sarah Davis" />
+                  <h3>Sarah Davis</h3>
+                  <p>Backend Developer</p>
+                </div>
+                <div class="team-member">
+                  <img src="assets/hero.png" alt="David Wilson" />
+                  <h3>David Wilson</h3>
+                  <p>UX/UI Designer</p>
+                </div>
+                <div class="team-member">
+                  <img src="assets/hero.png" alt="Olivia Taylor" />
+                  <h3>Olivia Taylor</h3>
+                  <p>Marketing Specialist</p>
+                </div>
+                <div class="team-member">
+                  <img src="assets/hero.png" alt="Daniel Moore" />
+                  <h3>Daniel Moore</h3>
+                  <p>Content Creator</p>
+                </div>
+              </div>
+            </div>
+            <button class="carousel-arrow carousel-arrow-right" id="team-carousel-right" aria-label="Next team member">
+              &#8250;
+            </button>
+          </div>
+          <div class="carousel-dots" id="carousel-dots"></div>
+        </div>
+      </section>
+
+      <section id="faq" class="faq-section section-padding">
+        <div class="container">
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-item">
+            <h3>What is Vibe Coding?<span class="faq-icon">+</span></h3>
+            <p>
+              Vibe Coding offers practical coding courses designed to teach you
+              debugging and customization skills, preparing you for a freelance
+              career.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>Who are these courses for?<span class="faq-icon">+</span></h3>
+            <p>
+              Our courses are for non-technical learners who want to develop a
+              problem-solving mindset and gain real-world coding skills.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>Do I need prior coding experience?<span class="faq-icon">+</span></h3>
+            <p>
+              No prior experience is required. Our curriculum is designed to
+              take you from beginner to a confident problem solver.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      <div class="container">
+        <p>&copy; 2026 Vibe Coding. All rights reserved.</p>
+        <div class="social-links">
+          <a href="#">Facebook</a>
+          <a href="#">Twitter</a>
+          <a href="#">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Custom Modal Popup for Get Started Today -->
+    <div id="custom-modal" class="modal">
+      <div class="modal-content">
+        <p>Start your coding journey today!</p>
+        <button id="modal-ok-button" class="btn primary">OK</button>
+      </div>
+    </div>
+
+    <!-- Custom Modal Popup for Enroll Now -->
+    <div id="enroll-modal" class="modal">
+      <div class="modal-content">
+        <p>Thank you for your interest! Please check our courses.</p>
+        <button id="enroll-modal-ok-button" class="btn primary">OK</button>
+      </div>
+    </div>
+
+<script src="app.js"></script>
+  </body>
+</html>
