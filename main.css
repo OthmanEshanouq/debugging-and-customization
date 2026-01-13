@@ -341,9 +341,6 @@ h2 {
     scroll-snap-align: center;
 }
 
-.team-member:hover {
-    transform: translateY(-10px);
-}
 
 .team-member img {
     width: 150px;
@@ -611,6 +608,12 @@ footer .container {
 }
 
 
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+}
 
 @media (max-width: 768px) {
     header nav {
